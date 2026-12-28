@@ -28,7 +28,9 @@ bulgu(async () => {
       aciklama: [["En yoğun gün", RENK.deniz], ["Diğer günler", "#c3cbe0"]],
     },
     not: "Ocak-Mart 2024 yolculuk sayıları." + (beklenenGun
-      ? " Yoğunluğun nedeni tahmindir. Kandil tarihi: https://www.fatih.bel.tr/tr/main/kultursanat/etkinlik/berat-kandili-ozel-programi/1207 Maç tarihi: https://www.tff.org/Default.aspx?pageID=29&macId=249418"
-      : ""),
+      ? " Yoğunluğun nedeni tahmindir. Kandil: 'Fatih Belediyesi, berat kandili özel programı, 24 Şubat 2024' Maç: 'tff.org, Fenerbahçe - Kasımpaşa maçı, 24 Şubat 2024'"
+      : ""), 
+    //Kandil: https://www.fatih.bel.tr/tr/main/kultursanat/etkinlik/berat-kandili-ozel-programi/1207
+    // Maç: https://www.tff.org/Default.aspx?pageID=29&macId=249418
   };
 });

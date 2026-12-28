@@ -2,9 +2,9 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi: https://potential-happiness-x55q96w5grx9cpgwq-8000.app.github.dev/kesfet.html#hat-%C4%B0DO-%C4%B0ST2
+① Panelde baktığım sayfanın adresi: https://hkselvi.github.io/istanbul-mobilite-veri-platformu/kesfet.html#hat-%C4%B0DO-%C4%B0ST2
 ② Orada gördüğüm şey: Olağan bir hafta içi gününde 1.490 yolculuk yapılıyor; pazar günü bu sayı 1.230 iken 24 Şubat 2024'te Sirkeci - Harem vapur hattında en yüksek sayıda yolcu alınmış (2585).
-③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım): Berat Kandili, Kadıköy'deki Fenerbahçe maçı ve Cumartesi günü hareketliliğinin aynı güne denk gelmesi yer alıyor. (Kaynak: https://www.fatih.bel.tr/tr/main/kultursanat/etkinlik/berat-kandili-ozel-programi/1207)
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım): Berat Kandili, Kadıköy'deki Fenerbahçe maçı ve Cumartesi günü hareketliliğinin aynı güne denk gelmesi yer alıyor. (Kaynak: https://www.fatih.bel.tr/tr/main/kultursanat/etkinlik/berat-kandili-ozel-programi/1207 ve Maç: https://www.tff.org/Default.aspx?pageID=29&macId=249418)
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
