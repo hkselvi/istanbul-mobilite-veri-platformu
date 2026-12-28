@@ -1,8 +1,8 @@
 {
   "ad": "Hatice Kübra Selvi",
-  "unvan": "",
-  "linkedin": "",
+  "unvan": "Bilgisayar Mühendisi",
+  "linkedin": "https://www.linkedin.com/in/haticekubraselvi/",
   "github": "https://github.com/hkselvi/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Yolculuk tablosu yolculuk yerine yolcu sütununu topladığı için doğru sonuç vermiyordu ama hata da vermediği için fark etmek denetim olmadan çok zor olurdu, denetlemede ilgili sütun düzeltildi ve sorun giderildi.",
+  "karar": "Raporun oluşturulmasını herhangi bir tarih ya da saat yerine silver tablosunun güncellenme durumuna endeksledim. Çünkü platform canlı yoğunluğu aktarmak üzerine oluşturuldu ve her olay önemli rapor için."
 }
